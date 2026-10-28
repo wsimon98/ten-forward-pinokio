@@ -19,13 +19,25 @@ module.exports = {
       }
     },
     {
+      // the music engine at the commit this release was tested with (Wan2GP keeps its models in ckpts/, which git leaves alone)
+      method: "shell.run",
+      params: {
+        path: "app",
+        message: [
+          "git -C wan2gp fetch origin",
+          "git -C wan2gp checkout -f 97845dc88f43a9827097a18392f2318561d0d43b"
+        ]
+      }
+    },
+    {
       method: "shell.run",
       params: {
         venv: "venv",
         path: "app",
         message: [
           "uv pip install -r wan2gp/requirements.txt --index-strategy unsafe-best-match",
-          "uv pip install -r requirements.txt"
+          "uv pip install -r requirements.txt",
+          "uv pip uninstall mmgp"
         ]
       }
     },

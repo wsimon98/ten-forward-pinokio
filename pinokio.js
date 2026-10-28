@@ -6,7 +6,9 @@ module.exports = {
   icon: "icon.png",
   menu: async (kernel, info) => {
     let installed = info.exists("app/venv")
+    let trainer = info.exists("app/trainer/venv")
     let running = {
+      install_trainer: info.running("install_trainer.js"),
       install: info.running("install.js"),
       start: info.running("start.js"),
       update: info.running("update.js"),
@@ -18,6 +20,13 @@ module.exports = {
         icon: "fa-solid fa-plug",
         text: "Installing",
         href: "install.js",
+      }]
+    } else if (running.install_trainer) {
+      return [{
+        default: true,
+        icon: "fa-solid fa-dumbbell",
+        text: "Installing the trainer",
+        href: "install_trainer.js",
       }]
     } else if (running.update) {
       return [{
@@ -79,6 +88,10 @@ module.exports = {
           icon: "fa-solid fa-plug",
           text: "Update",
           href: "update.js",
+        }, {
+          icon: "fa-solid fa-dumbbell",
+          text: trainer ? "<div><strong>Reinstall the trainer</strong><div>The Train tab's trainer (NVIDIA, 24 GB)</div></div>" : "<div><strong>Install the trainer</strong><div>For the Train tab: teach it a style from your own songs. NVIDIA, 24 GB, about 15 GB of downloads</div></div>",
+          href: "install_trainer.js",
         }, {
           icon: "fa-solid fa-plug",
           text: "Install",

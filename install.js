@@ -25,7 +25,7 @@ module.exports = {
         path: "app",
         message: [
           "git clone https://github.com/deepbeepmeep/Wan2GP wan2gp",
-          "git -C wan2gp checkout 09a6c1dad469fc3a2dc7577b9ab0a08254be9ad2"
+          "git -C wan2gp checkout 97845dc88f43a9827097a18392f2318561d0d43b"
         ]
       }
     },
@@ -49,7 +49,8 @@ module.exports = {
         message: [
           "uv pip install -r wan2gp/requirements.txt --index-strategy unsafe-best-match",
           "uv pip install hf-xet pip comtypes",
-          "uv pip install -r requirements.txt"
+          "uv pip install -r requirements.txt",
+          "uv pip uninstall mmgp"
         ]
       }
     },

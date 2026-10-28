@@ -8,8 +8,10 @@ computer or a phone browser, and an Android app that is only the dial.
 ## What Install does
 
 1. Clones the app: `https://github.com/wsimon98/ten-forward-release` into `app`.
-2. Clones the music engine: Wan2GP, pinned to commit `09a6c1d`, into `app/wan2gp`. That exact tree is the
-   one Ten Forward is built against; a newer Wan2GP can change the API it calls.
+2. Clones the music engine: Wan2GP 18.84, pinned to commit `97845dc`, into `app/wan2gp`. That exact tree is
+   the one Ten Forward is tested against; a newer Wan2GP can change the API it calls. (Before 1.7.3 it was
+   13.02, `09a6c1d`: **Update** moves an older install across. Update reads its own steps before it fetches
+   the new launcher, so on an install older than 1.7.3 press **Update twice**.)
 3. Builds a Python 3.11 environment in `app/venv` with the right torch for your card (`torch.js`, the same
    one the Wan2GP launcher uses), then the requirements of both.
 
@@ -42,6 +44,14 @@ Change it in `start.js` if something else on your machine already uses 8410.
 **Settings → The phone app** has the APK and the two addresses to type into it. The app is only the
 dial: channels, what is playing, pause, skip, heart, sleep timer, with the controls on the lock screen.
 Channels are made and changed on the web page.
+
+## The trainer (Train tab)
+
+**Install the trainer** (in the menu once Ten Forward is installed) sets up what the Train tab needs to teach
+YuE2 a style from a folder of your own songs: Ostris' AI Toolkit at a pinned commit with a Windows fix
+(`app/trainer_setup`), its own Python 3.12 environment with CUDA 13 torch, the weights it trains against
+(about 9 GB, from Hugging Face) and an FFmpeg build. All of it goes into `app/trainer`. It needs an NVIDIA
+card with 24 GB; while a style trains the radio stops making songs and the card is all the trainer's.
 
 ## Reset
 
