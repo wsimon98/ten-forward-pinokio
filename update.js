@@ -44,7 +44,7 @@ module.exports = {
     {
       method: "notify",
       params: {
-        html: "Ten Forward is up to date. Your channels, songs and settings were left alone."
+        html: "10FWD is up to date. Your channels, songs and settings were left alone."
       }
     }
   ]

@@ -1,4 +1,4 @@
-# Ten Forward (Pinokio launcher)
+# 10FWD (Pinokio launcher)
 
 Your own AI radio, on your own computer. It writes the lyrics, sings them with YuE2 on your graphics
 card, and keeps its channels stocked so there is always something new on: Late Shift, Sad Boy Pop and
@@ -9,7 +9,7 @@ computer or a phone browser, and an Android app that is only the dial.
 
 1. Clones the app: `https://github.com/wsimon98/ten-forward-release` into `app`.
 2. Clones the music engine: Wan2GP 18.84, pinned to commit `97845dc`, into `app/wan2gp`. That exact tree is
-   the one Ten Forward is tested against; a newer Wan2GP can change the API it calls. (Before 1.7.3 it was
+   the one 10FWD is tested against; a newer Wan2GP can change the API it calls. (Before 1.7.3 it was
    13.02, `09a6c1d`: **Update** moves an older install across. Update reads its own steps before it fetches
    the new launcher, so on an install older than 1.7.3 press **Update twice**.)
 3. Builds a Python 3.11 environment in `app/venv` with the right torch for your card (`torch.js`, the same
@@ -22,7 +22,7 @@ first time a song is made, so the first song on a fresh install takes a while.
 
 * An NVIDIA card. 24 GB is comfortable, 16 GB works with shorter songs.
 * A lyric writer: [Ollama](https://ollama.com) with `qwen2.5:14b` (or `qwen2.5:7b` on a smaller card).
-  Start it, pull the model, and check the address in Ten Forward's **Settings → Lyric writer**.
+  Start it, pull the model, and check the address in 10FWD's **Settings → Lyric writer**.
 * Optional: [Tailscale](https://tailscale.com) on this computer and on your phone, if you want the radio
   when you are not at home. Run `app\tailscale_serve.ps1` once and put the address it prints into
   **Settings → Addresses**.
@@ -32,7 +32,7 @@ first time a song is made, so the first song on a fresh install takes a while.
 Press **Start**. The web page opens at `http://127.0.0.1:8410`. Phones and other machines on the same
 wifi use this computer's own address, which the page shows under **Settings → The phone app**.
 
-Ten Forward listens on `0.0.0.0` so those phones can reach it. That is a deliberate difference from most
+10FWD listens on `0.0.0.0` so those phones can reach it. That is a deliberate difference from most
 Pinokio apps, which bind to localhost: a radio nobody can hear from the kitchen is not a radio. Nothing
 is published to the internet — off-network listening goes through Tailscale, which is private to you.
 
@@ -47,7 +47,7 @@ Channels are made and changed on the web page.
 
 ## The trainer (Train tab)
 
-**Install the trainer** (in the menu once Ten Forward is installed) sets up what the Train tab needs to teach
+**Install the trainer** (in the menu once 10FWD is installed) sets up what the Train tab needs to teach
 YuE2 a style from a folder of your own songs: Ostris' AI Toolkit at a pinned commit with a Windows fix
 (`app/trainer_setup`), its own Python 3.12 environment with CUDA 13 torch, the weights it trains against
 (about 9 GB, from Hugging Face) and an FFmpeg build. All of it goes into `app/trainer`. It needs an NVIDIA

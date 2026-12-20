@@ -1,7 +1,7 @@
 const path = require('path')
 module.exports = {
   version: "8.0",
-  title: "Ten Forward",
+  title: "10FWD",
   description: "Your own AI radio. It writes the lyrics, sings them with YuE2 on your own graphics card, and keeps twelve channels stocked so there is always something new on. Web page for any browser, plus an Android app that is just the dial. Nothing is uploaded anywhere.",
   icon: "icon.png",
   menu: async (kernel, info) => {
@@ -49,7 +49,7 @@ module.exports = {
           return [{
             default: true,
             icon: "fa-solid fa-radio",
-            text: "Open Ten Forward",
+            text: "Open 10FWD",
             href: local.url,
           }, {
             icon: "fa-solid fa-mobile-screen",

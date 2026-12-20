@@ -66,7 +66,7 @@ module.exports = {
     {
       method: "notify",
       params: {
-        html: "Ten Forward is installed. Press Start, then open Settings and point it at your Ollama. The music model downloads itself (13 GB) the first time a song is made."
+        html: "10FWD is installed. Press Start, then open Settings and point it at your Ollama. The music model downloads itself (13 GB) the first time a song is made."
       }
     }
   ]

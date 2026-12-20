@@ -76,7 +76,7 @@ module.exports = {
     {
       method: "notify",
       params: {
-        html: "The trainer is installed. Start Ten Forward and open the Train tab."
+        html: "The trainer is installed. Start 10FWD and open the Train tab."
       }
     }
   ]
