@@ -3,7 +3,8 @@
 Your own AI radio, on your own computer. It writes the lyrics, sings them with YuE2 on your graphics
 card, and keeps its channels stocked so there is always something new on: Late Shift, Sad Boy Pop and
 Engineering to start, and any you add. There is a web page for a
-computer or a phone browser, and an Android app that is only the dial.
+computer or a phone browser, and an Android app that is only the dial. Each channel has a mix you set: full
+covers, a real chorus with new verses, or originals; and it can write by your own songwriting guide.
 
 ## What Install does
 
