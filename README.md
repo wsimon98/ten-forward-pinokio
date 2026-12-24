@@ -42,9 +42,9 @@ Change it in `start.js` if something else on your machine already uses 8410.
 
 ## The phone app
 
-**Settings → The phone app** has the APK and the two addresses to type into it. The app is only the
-dial: channels, what is playing, pause, skip, heart, sleep timer, with the controls on the lock screen.
-Channels are made and changed on the web page.
+**Settings → The phone app** has the APK and the two addresses to type into it. It has
+your channels and what is on, the song library and downloads, a page to make songs and channels, and a car
+screen, with the controls on the lock screen too. It offers its own updates when this computer has a newer one.
 
 ## The trainer (Train tab)
 
